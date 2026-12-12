@@ -38,14 +38,20 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 ## Movies & TV Shows
 
+- [Bingers](https://bingers.app/) - A social TV show and movie tracker with a watchlist, episode tracking, ratings, community reactions, and TV Time history import. Web, Android, iOS · Freemium.
 - [IMDb](https://www.imdb.com/) - A movie and television database with watchlists, personal ratings, reviews, and recommendations. Web, Android, iOS · Free.
 - [JustWatch](https://www.justwatch.com/) - A streaming guide for finding movies and TV shows, with watchlists and streaming availability filters. Web, Android, iOS.
 - [Letterboxd](https://letterboxd.com/) - A social film diary for logging movies, writing reviews, rating films, creating lists, and discovering cinema. Web, Android, iOS · Freemium.
 - [Movary](https://movary.org/) - A self-hosted movie tracker for watch history, ratings, statistics, and imports from Trakt, Letterboxd, and Netflix. Web, PWA, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/leepeuker/movary)).
+- [Movie Paradise](https://movieparadise.app/) - A movie and TV show tracker and diary for episode tracking, ratings, lists, calendars, statistics, and imports from TV Time, Trakt, and Letterboxd. Web, Android, iOS · Freemium.
 - [MovieLens](https://movielens.org/) - A non-commercial movie recommendation platform that uses personal ratings and viewing preferences. Web · Free · No **Ads**.
+- [Muvy](https://muvyapp.com/) - A movie and TV show tracker and diary for logging films and episodes, watchlists, ratings, reviews, lists, statistics, and imports from TV Time, Trakt, and Letterboxd. Web, Android, iOS · Freemium.
 - [Scrob](https://scrob.app/) - A self-hosted movie and TV tracker that syncs watch history, ratings, and lists from Plex, Jellyfin, and Emby, with real-time scrobbling via webhooks and Trakt and Simkl sync. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/ellite/scrob/blob/main/LICENSE.md)).
 - [Serializd](https://www.serializd.com/) - A social TV tracker for logging shows and episodes, writing reviews, creating lists, and following other television fans. Web, Android, iOS · Free.
+- [Showly](https://www.showlyapp.com/) - A TV show and movie tracker fully integrated with Trakt.tv for tracking progress, watchlists, collections, lists, statistics, and notifications. Android, iOS · Freemium.
 - [Simkl](https://simkl.com/) - Track movies, TV shows, and anime with watch history, automatic tracking integrations, statistics, and personalized recommendations. Web, Android, iOS · Freemium.
+- [Sofa Time](https://sofatime.app/) - A TV show and movie tracker for discovering titles across streaming services, tracking episodes, organizing lists, ratings, calendars, statistics, and syncing with Trakt and Simkl. Android, iOS · Freemium.
+- [Suite TV](https://www.suitetv.app/en) - A TV show and movie tracker for checking off episodes, ratings and reactions, comments, friends, shared lists, statistics, and importing TV Time history. Web, Android, iOS · Freemium.
 - [TMDB](https://www.themoviedb.org/) - A community-driven movie and TV database with personal watchlists, custom lists, ratings, and detailed media information. Web, Android, iOS · Free.
 - [Trakt](https://trakt.tv/) - Track movies and TV shows, manage watch history, discover recommendations, and synchronize viewing activity across supported applications. Web, Android, iOS · Freemium.
 - [WeTrakr](https://wetrakr.com/) - A movie and TV tracker with automatic viewing tracking, streaming integrations, watchlists, ratings, and history imports. Web · Freemium · No **Ads**.
