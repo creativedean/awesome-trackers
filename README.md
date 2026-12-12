@@ -11,6 +11,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Anime & Manga](#anime--manga)
 - [Music & Scrobbling](#music--scrobbling)
 - [Video Games](#video-games)
+- [Board Games](#board-games)
 - [Cross-Media Trackers](#cross-media-trackers)
 - [Discontinued Services](#discontinued-services)
 
@@ -69,6 +70,17 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 - [Backloggd](https://backloggd.com/) - A video game collection tracker for logging played, playing, backlog, and wishlist games with ratings, reviews, lists, and play journals. Web · Free.
 - [HowLongToBeat](https://howlongtobeat.com/) - A community-driven video game database for tracking completed games, managing backlogs, and recording playtime. Web · Free.
+
+## Board Games
+
+- [Board Game Stats](https://www.bgstatsapp.com/) - A board game tracker for collection management, play and score logging, and statistics with BoardGameGeek sync. Android, iOS · Paid.
+- [Board Games Tracker](https://boardgamestracker.com/) - A free board game tracker for logging results and scores, win rates and player statistics, collections, and wishlists. Web, Android · Free.
+- [Boardgame Tracker](https://boardgame-tracker.com/) - A beta board game tracker for cataloguing owned games, logging plays and game nights, and keeping statistics. Web · Free · No **Ads**.
+- [BoardGameGeek](https://boardgamegeek.com/) - A board game database and community for tracking personal collections, ratings, reviews, and play logs. Web, Android, iOS · Freemium.
+- [BoardGameTracker](https://mregni.github.io/BoardGameTracker/) - A self-hosted board game statistics tracker for analyzing collections, gaming sessions, spending, and player performance with BoardGameGeek integration. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/mregni/BoardGameTracker)).
+- [Ludoya](https://ludoya.com/) - A board game tracker for logging plays and scores, managing collections and loans, viewing statistics, and finding game nights, with BoardGameGeek sync. Web, Android, iOS · Freemium.
+- [Meeplay](https://meeplay.io/) - A board game app for logging plays and scores, organizing collections and wishlists, and viewing statistics in a catalog synced with BoardGameGeek. Web, Android, iOS · Freemium.
+- [MeepleStats](https://github.com/TommyTheHuman/MeepleStats) - A self-hosted web application for tracking board game matches, player statistics, and wishlists for your group of friends. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/TommyTheHuman/MeepleStats)).
 
 ## Cross-Media Trackers
 
