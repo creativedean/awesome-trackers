@@ -1,0 +1,29 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Lint Markdown
+        uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          globs: "**/*.md"
+
+      - name: Validate issue form YAML
+        run: ruby -e 'require "yaml"; YAML.parse_file(".github/ISSUE_TEMPLATE/suggest-tracker.yml")'
+
+      - name: Check alphabetical order
+        run: python3 .github/scripts/check_readme_order.py
