@@ -75,6 +75,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Pano Scrobbler](https://kawaiidango.github.io/pano-scrobbler/) - A music scrobbler for Android, Windows, and Linux that scrobbles playback from apps and media players to Last.fm, Libre.fm, ListenBrainz, and other compatible services, with listening charts and statistics. Android, Windows, Linux · Free · No **Ads** · **Open Source** ([GPL-3.0-or-later](https://github.com/kawaiiDango/pano-scrobbler)).
 - [Rate Your Music](https://rateyourmusic.com/) - A community-driven music database for rating albums, reviewing releases, creating lists, and exploring charts. Web · Free.
 - [Web Scrobbler](https://webscrobbler.com/) - A browser extension for scrobbling music played in the browser to Last.fm, Libre.fm, and ListenBrainz, with now-playing notifications and a metadata filter. Web · Free · No **Ads** · **Open Source** ([MIT](https://github.com/web-scrobbler/web-scrobbler/blob/master/LICENSE.md)).
+- [Your Spotify](https://github.com/Yooooomi/your_spotify) - A self-hosted Spotify tracking dashboard for recording listening history and exploring personal listening statistics and charts. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/Yooooomi/your_spotify/blob/master/LICENSE)).
 
 ## Video Games
 
