@@ -30,7 +30,9 @@ body:
         - Anime & Manga
         - Music & Scrobbling
         - Video Games
+        - Board Games
         - Cross-Media Trackers
+        - Scrobbling & Sync Tools
     validations:
       required: true
   - type: textarea

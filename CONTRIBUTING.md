@@ -6,7 +6,7 @@ Contributions are welcome! Please follow these guidelines when suggesting or add
 
 Include user-facing services or tools that help people track, log, organize, or manage personal media activity, collections, lists, backlogs, or progress.
 
-The accepted categories are Books & Reading, Movies & TV Shows, Anime & Manga, Music & Scrobbling, Video Games, and Cross-Media Trackers. Put each tracker in the most specific category that fits; use Cross-Media Trackers for services covering multiple media categories.
+The accepted categories are Books & Reading, Movies & TV Shows, Anime & Manga, Music & Scrobbling, Video Games, Board Games, Cross-Media Trackers, and Scrobbling & Sync Tools. Put each tracker in the most specific category that fits; use Cross-Media Trackers for services covering multiple media categories.
 
 General catalogs, streaming guides, or recommendation services are in scope only when they also provide a relevant personal tracking or organization feature, such as watchlists, reading lists, ratings, or collection management.
 

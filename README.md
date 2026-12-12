@@ -145,7 +145,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 ## Contributing
 
-Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a suggestion or pull request.
+Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a suggestion or pull request. You can also [suggest a tracker](https://github.com/creativedean/awesome-trackers/issues/new?template=suggest-tracker.yml).
 
 ## Disclaimer
 
