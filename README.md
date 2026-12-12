@@ -69,7 +69,20 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 ## Video Games
 
 - [Backloggd](https://backloggd.com/) - A video game collection tracker for logging played, playing, backlog, and wishlist games with ratings, reviews, lists, and play journals. Web · Free.
+- [GameLog](https://gamelog.me/) - A video game backlog tracker for organizing your library into completed, in-progress with objectives, and wishlist games, with reviews and a shareable player profile. Web · Free.
+- [GameScrobbler](https://gamescrobbler.com/) - A cross-platform gaming tracker that unifies playtime, sessions, achievements, and library analytics from Steam, PlayStation, Xbox, Playnite, and Overwolf in one dashboard. Web · Free · No **Ads**.
+- [GameTrack](https://gametrack.app/) - A video game tracker for organizing your library and backlog, logging play sessions, and writing ratings and reviews, with automatic sync from connected gaming accounts. iOS, Android, macOS · Freemium.
+- [Giant Bomb](https://www.giantbomb.com/game-tracker) - A video game tracker for classifying games as played, in progress, backlog, beaten, or completed, and writing ratings and reviews. Web · Free.
+- [Grouvee](https://www.grouvee.com/) - A video game collection tracker for organizing games on virtual shelves, tracking playthroughs and playtime, and writing ratings and reviews, with game data imported daily from IGDB. Web, iOS · Freemium.
 - [HowLongToBeat](https://howlongtobeat.com/) - A community-driven video game database for tracking completed games, managing backlogs, and recording playtime. Web · Free.
+- [IGDB](https://www.igdb.com/) - A video game database for discovering, rating, and keeping track of games, with detailed information on releases, platforms, companies, and people. Web · Free.
+- [Infinite Backlog](https://infinitebacklog.net/) - A video game collection tracker for organizing a cross-platform library and backlog, with statistics, achievements, challenges, reviews, and lists. Web · Free · No **Ads**.
+- [PlayTracker](https://playtracker.net/) - A cross-platform gaming tracker that unites your libraries, achievements, and statistics from linked platforms in one profile, with social features, challenges, and game analytics. Web, Windows · Freemium.
+- [Spawnr](https://spawnr.es/) - A social video game tracker and diary for logging everything you play, with ratings, reviews, a managed backlog queue, and ranked lists. Web, Android, iOS · Freemium.
+- [Stash](https://stash.games/) - A social video game tracker for logging your collection, completion status, and playtime, and writing ratings and reviews, with Steam import and release alerts. Web, Android, iOS · Freemium.
+- [Tracker.gg](https://tracker.gg/) - A player statistics tracker for competitive games, with profiles, match history, and performance insights across titles like Valorant, Fortnite, Apex Legends, and Counter-Strike 2. Web, Android, iOS · Freemium.
+- [VideoGameTrackarr](https://github.com/wwwescape/VideoGameTrackarr) - A self-hosted web app for tracking your video game collection: what you own, what you want, and what you're playing, with an IGDB catalog, Steam sync, and wishlist sale alerts. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/wwwescape/VideoGameTrackarr)).
+- [WELEB](https://weleb.gg/) - A video game tracker and discovery search engine for organizing your library, logging play sessions, and finding games by advanced criteria, alone or cross-referenced with friends' libraries. Web · Free · No **Ads**.
 
 ## Board Games
 
