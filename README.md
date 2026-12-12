@@ -1,0 +1,94 @@
+# Awesome Trackers  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+A curated list of apps, websites, and self-hosted tools for tracking what you read, watch, listen to, play, and collect.
+
+Discover services to track books, movies, TV shows, anime, manga, music, video games, and more.
+
+## Contents
+
+- [Books & Reading](#books--reading)
+- [Movies & TV Shows](#movies--tv-shows)
+- [Anime & Manga](#anime--manga)
+- [Music & Scrobbling](#music--scrobbling)
+- [Video Games](#video-games)
+- [Cross-Media Trackers](#cross-media-trackers)
+- [Discontinued Services](#discontinued-services)
+
+## Legend
+
+- **Platforms:** Listed directly after the description (for example, Web, Android, iOS, Windows, macOS, Linux, Docker, or PWA).
+- **Self-hosted:** The software can be installed and operated on your own infrastructure.
+- **Free:** The service can be used without payment.
+- **Freemium:** A free tier is available, with optional paid features.
+- **Paid:** A subscription or payment is required.
+- **No Ads:** Advertising-free use is confirmed.
+- **Open Source:** The source repository and licence are linked.
+
+---
+
+## Books & Reading
+
+- [Goodreads](https://www.goodreads.com/) - A social book-tracking platform for organizing reading lists, tracking progress, rating books, and sharing reviews. Web, Android, iOS · Free.
+- [Hardcover](https://hardcover.app/) - A book-tracking platform for managing personal libraries, reading progress, lists, reviews, and ratings. Web, Android, iOS · Freemium.
+- [Libby](https://libbyapp.com/) - Borrow and read ebooks, audiobooks, and magazines from participating public libraries. Web, Android, iOS · Free (library card required).
+- [Skoob](https://www.skoob.com.br/) - A Brazilian social network for organizing books, tracking reading progress, creating lists, and sharing reviews. Web, Android, iOS · Free.
+- [The StoryGraph](https://thestorygraph.com/) - A book tracker for reading statistics, personalized recommendations, reading challenges, and mood-based discovery. Web, Android, iOS · Freemium.
+
+## Movies & TV Shows
+
+- [IMDb](https://www.imdb.com/) - A movie and television database with watchlists, personal ratings, reviews, and recommendations. Web, Android, iOS · Free.
+- [JustWatch](https://www.justwatch.com/) - A streaming guide for finding movies and TV shows, with watchlists and streaming availability filters. Web, Android, iOS.
+- [Letterboxd](https://letterboxd.com/) - A social film diary for logging movies, writing reviews, rating films, creating lists, and discovering cinema. Web, Android, iOS · Freemium.
+- [MovieLens](https://movielens.org/) - A non-commercial movie recommendation platform that uses personal ratings and viewing preferences. Web · Free · No **Ads**.
+- [Serializd](https://www.serializd.com/) - A social TV tracker for logging shows and episodes, writing reviews, creating lists, and following other television fans. Web, Android, iOS · Free.
+- [Simkl](https://simkl.com/) - Track movies, TV shows, and anime with watch history, automatic tracking integrations, statistics, and personalized recommendations. Web, Android, iOS · Freemium.
+- [TMDB](https://www.themoviedb.org/) - A community-driven movie and TV database with personal watchlists, custom lists, ratings, and detailed media information. Web, Android, iOS · Free.
+- [Trakt](https://trakt.tv/) - Track movies and TV shows, manage watch history, discover recommendations, and synchronize viewing activity across supported applications. Web, Android, iOS · Freemium.
+- [WeTrakr](https://wetrakr.com/) - A movie and TV tracker with automatic viewing tracking, streaming integrations, watchlists, ratings, and history imports. Web · Freemium · No **Ads**.
+
+## Anime & Manga
+
+- [AniList](https://anilist.co/) - Track anime and manga with detailed statistics, personalized lists, ratings, recommendations, and a public API. Web · Free.
+- [Anime-Planet](https://www.anime-planet.com/) - An anime and manga database with personal tracking lists, recommendations, reviews, and community-curated content. Web · Free.
+- [Kitsu](https://kitsu.app/) - Discover and track anime and manga with personalized lists, ratings, reviews, and community features. Web, Android, iOS · Free.
+- [MyAnimeList](https://myanimelist.net/) - Track anime episodes and manga reading progress, with ratings, reviews, and personalized lists. Web, Android, iOS · Freemium.
+
+## Music & Scrobbling
+
+- [Discogs](https://www.discogs.com/) - A music database and marketplace for cataloging physical collections, owned releases, and wantlists. Web, Android, iOS · Free.
+- [Koito](https://koito.io/) - A themeable, ListenBrainz-compatible scrobbler for tracking listening activity on your own server. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/gabehf/Koito)).
+- [Last.fm](https://www.last.fm/) - Track and discover music with listening history, statistics, charts, and recommendations. Web, Android, iOS · Freemium.
+- [ListenBrainz](https://listenbrainz.org/) - An open-source music tracker for recording scrobbles, generating listening statistics, and discovering music. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([GPL-2.0-or-later](https://github.com/metabrainz/listenbrainz-server)).
+- [Multi-Scrobbler](https://foxxmd.github.io/multi-scrobbler/) - A self-hosted music scrobbler that collects listening activity from multiple sources and forwards it to tracking services. Web, Docker, Linux · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/FoxxMD/multi-scrobbler)).
+- [Musicboard](https://musicboard.app/) - A music community for rating albums, writing reviews, organizing collections, and discovering music. Android, iOS · Freemium.
+- [Rate Your Music](https://rateyourmusic.com/) - A community-driven music database for rating albums, reviewing releases, creating lists, and exploring charts. Web · Free.
+
+## Video Games
+
+- [HowLongToBeat](https://howlongtobeat.com/) - A community-driven video game database for tracking completed games, managing backlogs, and recording playtime. Web · Free.
+
+## Cross-Media Trackers
+
+- [Achriom](https://www.achriom.com/) - An all-in-one personal media library for books, movies, TV shows, anime, manga, music, podcasts, and games, with AI-powered collection insights. Web, iOS, Android · Freemium.
+- [Ryot](https://ryot.io/) - A tracker for books, movies, TV shows, anime, manga, music, podcasts, video games, and fitness activities. Web, PWA, Docker · **Self-hosted** · Freemium · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/IgnisDa/ryot)).
+- [Yamtrack](https://fuzzygrim.github.io/Yamtrack/) - A media tracker for movies, TV shows, anime, manga, video games, books, comics, and board games. Web, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/FuzzyGrim/Yamtrack)).
+
+## Discontinued Services
+
+- [TV Time](https://www.tvtime.com/) - A discontinued social TV tracker for logging watched episodes, movies, ratings, and viewing history. Discontinued July 15, 2026.
+
+---
+
+## Contributing
+
+Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a suggestion or pull request.
+
+## Disclaimer
+
+This is an independent community-curated list. Inclusion does not imply endorsement or affiliation with any listed service.
+
+Information about pricing, platforms, advertising, and availability may change over time.
+
+## License
+
+The contents of this repository are dedicated to the public domain under [CC0 1.0](LICENSE).

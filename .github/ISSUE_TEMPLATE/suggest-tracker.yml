@@ -1,0 +1,84 @@
+name: Suggest a tracker
+description: Suggest a service for the Awesome Trackers list
+title: "Add [tracker name]"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a tracker for the list. Only include details you can confirm with reliable sources; unknown details can be left blank.
+  - type: input
+    id: name
+    attributes:
+      label: Tracker name
+      placeholder: Service name
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - Books & Reading
+        - Movies & TV Shows
+        - Anime & Manga
+        - Music & Scrobbling
+        - Video Games
+        - Cross-Media Trackers
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: Write a concise, objective description in English.
+    validations:
+      required: true
+  - type: textarea
+    id: platforms
+    attributes:
+      label: Confirmed platforms
+      description: List only platforms confirmed by a reliable source.
+      placeholder: Web, Android, iOS
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing (if confirmed)
+      description: Leave blank if you could not confirm the pricing.
+      options:
+        - Free
+        - Freemium
+        - Paid
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Confirmed features
+      options:
+        - label: Self-hosting is supported
+        - label: Ad-free use is confirmed
+        - label: The project is open source
+  - type: input
+    id: repository
+    attributes:
+      label: Source repository
+      description: Required when the project is open source.
+      placeholder: https://github.com/owner/project
+  - type: input
+    id: license
+    attributes:
+      label: Open-source licence
+      description: Include the licence name and a link to it.
+      placeholder: MIT (https://github.com/owner/project/blob/main/LICENSE)
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Link to sources confirming the details above.
+    validations:
+      required: true
