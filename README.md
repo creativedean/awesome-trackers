@@ -13,6 +13,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Video Games](#video-games)
 - [Board Games](#board-games)
 - [Cross-Media Trackers](#cross-media-trackers)
+- [Scrobbling & Sync Tools](#scrobbling--sync-tools)
 - [Discontinued Services](#discontinued-services)
 
 ## Legend
@@ -127,6 +128,14 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [UpNext Brief](https://upnextbrief.com/) - A cross-media release tracker for books, TV shows, movies, music, games, and live events, with release-day email alerts and imports from Trakt, Simkl, Serializd, and TV Time exports. Web, Android, iOS · Freemium.
 - [Watcharr](https://watcharr.app/) - A self-hostable watched list for movies, TV shows, anime, and optionally video games, with ratings, status tracking, and user authentication. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/sbondCo/Watcharr)).
 - [Yamtrack](https://fuzzygrim.github.io/Yamtrack/) - A media tracker for movies, TV shows, anime, manga, video games, books, comics, and board games. Web, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/FuzzyGrim/Yamtrack)).
+
+## Scrobbling & Sync Tools
+
+- [MAL-Sync](https://malsync.moe/) - A browser extension and userscript that automatically tracks anime episodes and manga chapters on supported streaming and reading sites and syncs progress to MyAnimeList, AniList, Kitsu, Simkl, Shikimori, and MangaBaka, with list sync between databases. Web · Free · **Open Source** ([GPL-3.0](https://github.com/MALSync/MALSync/blob/master/LICENSE)).
+- [Playnite](https://playnite.link/) - An open-source video game library manager that imports and unifies libraries from Steam, Epic, GOG, EA App, Battle.net, Ubisoft Connect, and emulators in one interface, with playtime tracking and automatic metadata from IGDB. Windows · Free · **Open Source** ([MIT](https://github.com/JosefNemec/Playnite/blob/master/LICENSE.md)).
+- [PlexTraktSync](https://github.com/Taxel/PlexTraktSync) - A self-hosted two-way sync tool between Plex Media Server and Trakt for watched status, ratings, collections, and watchlists, with optional live scrobbling of plays to Trakt. Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/Taxel/PlexTraktSync/blob/main/LICENSE)).
+- [Taiga](https://taiga.moe/) - A desktop anime tracker for Windows that automatically detects episodes watched in media players or browsers and scrobbles progress to AniList, Kitsu, and MyAnimeList. Windows · Free · **Open Source** ([GPL-3.0](https://github.com/erengy/taiga/blob/v2/LICENSE)).
+- [WatchState](https://github.com/arabcoders/watchstate) - A self-hosted service that syncs play state and watch progress across Plex, Jellyfin, and Emby media servers, with multi-user support, webhook events, and scheduled exports. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/arabcoders/watchstate/blob/master/LICENSE)).
 
 ## Discontinued Services
 
