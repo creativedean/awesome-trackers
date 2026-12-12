@@ -30,9 +30,12 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 ## Books & Reading
 
 - [BookWyrm](https://joinbookwyrm.com/) - A federated social network for tracking reading status, writing reviews, and discovering books through ActivityPub communities. Web, Docker · **Self-hosted** · Free · **Open Source** ([Anti-Capitalist Software License v1.4](https://codeberg.org/bookwyrm-social/bookwyrm/src/branch/main/LICENSE.md)).
+- [Fable](https://fable.co/) - A social book tracker for organizing reading lists, setting goals and streaks, rating and reviewing books, and joining book clubs, with TV show tracking and Goodreads import. Android, iOS · Freemium.
 - [Goodreads](https://www.goodreads.com/) - A social book-tracking platform for organizing reading lists, tracking progress, rating books, and sharing reviews. Web, Android, iOS · Free.
 - [Hardcover](https://hardcover.app/) - A book-tracking platform for managing personal libraries, reading progress, lists, reviews, and ratings. Web, Android, iOS · Freemium.
+- [Jelu](https://github.com/bayang/jelu) - A self-hosted book tracker for read, currently reading, and want-to-read lists, with reading history and statistics, reviews, tags, and Goodreads import. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/bayang/jelu/blob/main/LICENSE)).
 - [Libby](https://libbyapp.com/) - Borrow and read ebooks, audiobooks, and magazines from participating public libraries. Web, Android, iOS · Free (library card required).
+- [Openreads](https://github.com/mateusz-bak/openreads) - A privacy-oriented open-source book tracker for keeping lists of finished, currently reading, want-to-read, and unfinished books, with statistics and Open Library search. Android, iOS, Linux · Free · **Open Source** ([GPL-2.0](https://github.com/mateusz-bak/openreads/blob/master/LICENSE)).
 - [Skoob](https://www.skoob.com.br/) - A Brazilian social network for organizing books, tracking reading progress, creating lists, and sharing reviews. Web, Android, iOS · Free.
 - [The StoryGraph](https://thestorygraph.com/) - A book tracker for reading statistics, personalized recommendations, reading challenges, and mood-based discovery. Web, Android, iOS · Freemium.
 
@@ -48,6 +51,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Muvy](https://muvyapp.com/) - A movie and TV show tracker and diary for logging films and episodes, watchlists, ratings, reviews, lists, statistics, and imports from TV Time, Trakt, and Letterboxd. Web, Android, iOS · Freemium.
 - [Scrob](https://scrob.app/) - A self-hosted movie and TV tracker that syncs watch history, ratings, and lists from Plex, Jellyfin, and Emby, with real-time scrobbling via webhooks and Trakt and Simkl sync. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/ellite/scrob/blob/main/LICENSE.md)).
 - [Serializd](https://www.serializd.com/) - A social TV tracker for logging shows and episodes, writing reviews, creating lists, and following other television fans. Web, Android, iOS · Free.
+- [SeriesGuide](https://www.seriesgui.de/) - An Android TV show and movie tracker for tracking episodes and movies, watch history, lists, and statistics, with optional Trakt sync and cloud backup. Android · Freemium · **Open Source** ([GPL-3.0-or-later](https://github.com/UweTrottmann/SeriesGuide/blob/main/LICENSES/GPL-3.0-or-later.txt)).
 - [Showly](https://www.showlyapp.com/) - A TV show and movie tracker fully integrated with Trakt.tv for tracking progress, watchlists, collections, lists, statistics, and notifications. Android, iOS · Freemium.
 - [Simkl](https://simkl.com/) - Track movies, TV shows, and anime with watch history, automatic tracking integrations, statistics, and personalized recommendations. Web, Android, iOS · Freemium.
 - [Sofa Time](https://sofatime.app/) - A TV show and movie tracker for discovering titles across streaming services, tracking episodes, organizing lists, ratings, calendars, statistics, and syncing with Trakt and Simkl. Android, iOS · Freemium.
@@ -62,6 +66,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Anime-Planet](https://www.anime-planet.com/) - An anime and manga database with personal tracking lists, recommendations, reviews, and community-curated content. Web · Free.
 - [Kitsu](https://kitsu.app/) - Discover and track anime and manga with personalized lists, ratings, reviews, and community features. Web, Android, iOS · Free.
 - [MyAnimeList](https://myanimelist.net/) - Track anime episodes and manga reading progress, with ratings, reviews, and personalized lists. Web, Android, iOS · Freemium.
+- [Shikimori](https://shikimori.io/) - A Russian-language anime and manga encyclopedia and community for tracking watching and reading progress, with ratings, reviews, collections, and recommendations. Web · Free.
 
 ## Music & Scrobbling
 
@@ -70,6 +75,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Last.fm](https://www.last.fm/) - Track and discover music with listening history, statistics, charts, and recommendations. Web, Android, iOS · Freemium.
 - [Libre.fm](https://libre.fm/) - A free and open-source music scrobbling service for tracking listening history, statistics, and yearly recaps, as an alternative to Last.fm. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0-or-later](https://libre.fm/code/)).
 - [ListenBrainz](https://listenbrainz.org/) - An open-source music tracker for recording scrobbles, generating listening statistics, and discovering music. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([GPL-2.0-or-later](https://github.com/metabrainz/listenbrainz-server)).
+- [Maloja](https://github.com/krateng/maloja) - A self-hosted music scrobble database for tracking listening history and creating personal listening statistics and charts, with proxy scrobbling to other services. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/krateng/maloja)).
 - [Multi-Scrobbler](https://foxxmd.github.io/multi-scrobbler/) - A self-hosted music scrobbler that collects listening activity from multiple sources and forwards it to tracking services. Web, Docker, Linux · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/FoxxMD/multi-scrobbler)).
 - [Musicboard](https://musicboard.app/) - A music community for rating albums, writing reviews, organizing collections, and discovering music. Android, iOS · Freemium.
 - [Pano Scrobbler](https://kawaiidango.github.io/pano-scrobbler/) - A music scrobbler for Android, Windows, and Linux that scrobbles playback from apps and media players to Last.fm, Libre.fm, ListenBrainz, and other compatible services, with listening charts and statistics. Android, Windows, Linux · Free · No **Ads** · **Open Source** ([GPL-3.0-or-later](https://github.com/kawaiiDango/pano-scrobbler)).
@@ -109,6 +115,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 ## Cross-Media Trackers
 
 - [Achriom](https://www.achriom.com/) - An all-in-one personal media library for books, movies, TV shows, anime, manga, music, podcasts, and games, with AI-powered collection insights. Web, iOS, Android · Freemium.
+- [Kezai](https://www.kezai.app/en) - A cross-media cultural journal for books, films, series, manga, anime, and games, with progress tracking, notes, lists, a shared couple mode, browser-extension auto-tracking, and imports from Letterboxd, Goodreads, Trakt, and MyAnimeList. Web · Freemium · No **Ads**.
 - [Logfolio](https://logfolio.co/) - A cross-media tracker for books, manga, films, TV, anime, games, albums, songs, and podcasts on one shareable page, with ratings, reviews, lists, and imports from Goodreads, Letterboxd, StoryGraph, IMDb, Trakt, Steam, and Spotify. Web · Freemium.
 - [Refract](https://getrefract.app/) - A cross-media tracker for movies, TV shows, anime, and video games in one library, with episode and session tracking, a diary, statistics, and scrobbling from Plex, Jellyfin, Emby, Kodi, and Stremio. Web, Android, iOS · Freemium · No **Ads**.
 - [Ryot](https://ryot.io/) - A tracker for books, movies, TV shows, anime, manga, music, podcasts, video games, and fitness activities. Web, PWA, Docker · **Self-hosted** · Freemium · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/IgnisDa/ryot)).
@@ -116,6 +123,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Seenr](https://seenr.app/) - A social cross-media tracker for TV shows, movies, anime, manga, comics, books, podcasts, music, and video games, with episode and chapter tracking, release calendars, and imports from TV Time, Letterboxd, Trakt, and more. Web, Android, iOS · Freemium · No **Ads**.
 - [Sequel](https://www.getsequel.app/) - A cross-media wishlist tracker for movies, TV shows, games, books, and audiobooks, with release reminders, collections, and Trakt sync. iOS, macOS · Freemium.
 - [Taste Buds](https://tastebuds.club/) - A cross-media diary for films, TV shows, books, music, and games that rates every title on fourteen taste dimensions and builds a personal taste profile and predictions from your ratings. Web · Free · No **Ads**.
+- [Tonkatsu Box](https://hacan359.github.io/tonkatsu_box/) - An open-source collection manager for games, movies, TV shows, anime, manga, visual novels, books, and audio, with progress tracking, ratings, collections, and statistics. Web, Android, Windows, macOS, Linux, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/hacan359/tonkatsu_box/blob/main/LICENSE)).
 - [UpNext Brief](https://upnextbrief.com/) - A cross-media release tracker for books, TV shows, movies, music, games, and live events, with release-day email alerts and imports from Trakt, Simkl, Serializd, and TV Time exports. Web, Android, iOS · Freemium.
 - [Watcharr](https://watcharr.app/) - A self-hostable watched list for movies, TV shows, anime, and optionally video games, with ratings, status tracking, and user authentication. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/sbondCo/Watcharr)).
 - [Yamtrack](https://fuzzygrim.github.io/Yamtrack/) - A media tracker for movies, TV shows, anime, manga, video games, books, comics, and board games. Web, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/FuzzyGrim/Yamtrack)).
