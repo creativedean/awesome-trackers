@@ -28,6 +28,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 ## Books & Reading
 
+- [BookWyrm](https://joinbookwyrm.com/) - A federated social network for tracking reading status, writing reviews, and discovering books through ActivityPub communities. Web, Docker · **Self-hosted** · Free · **Open Source** ([Anti-Capitalist Software License v1.4](https://codeberg.org/bookwyrm-social/bookwyrm/src/branch/main/LICENSE.md)).
 - [Goodreads](https://www.goodreads.com/) - A social book-tracking platform for organizing reading lists, tracking progress, rating books, and sharing reviews. Web, Android, iOS · Free.
 - [Hardcover](https://hardcover.app/) - A book-tracking platform for managing personal libraries, reading progress, lists, reviews, and ratings. Web, Android, iOS · Freemium.
 - [Libby](https://libbyapp.com/) - Borrow and read ebooks, audiobooks, and magazines from participating public libraries. Web, Android, iOS · Free (library card required).
@@ -39,6 +40,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [IMDb](https://www.imdb.com/) - A movie and television database with watchlists, personal ratings, reviews, and recommendations. Web, Android, iOS · Free.
 - [JustWatch](https://www.justwatch.com/) - A streaming guide for finding movies and TV shows, with watchlists and streaming availability filters. Web, Android, iOS.
 - [Letterboxd](https://letterboxd.com/) - A social film diary for logging movies, writing reviews, rating films, creating lists, and discovering cinema. Web, Android, iOS · Freemium.
+- [Movary](https://movary.org/) - A self-hosted movie tracker for watch history, ratings, statistics, and imports from Trakt, Letterboxd, and Netflix. Web, PWA, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/leepeuker/movary)).
 - [MovieLens](https://movielens.org/) - A non-commercial movie recommendation platform that uses personal ratings and viewing preferences. Web · Free · No **Ads**.
 - [Serializd](https://www.serializd.com/) - A social TV tracker for logging shows and episodes, writing reviews, creating lists, and following other television fans. Web, Android, iOS · Free.
 - [Simkl](https://simkl.com/) - Track movies, TV shows, and anime with watch history, automatic tracking integrations, statistics, and personalized recommendations. Web, Android, iOS · Freemium.
@@ -65,12 +67,14 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 ## Video Games
 
+- [Backloggd](https://backloggd.com/) - A video game collection tracker for logging played, playing, backlog, and wishlist games with ratings, reviews, lists, and play journals. Web · Free.
 - [HowLongToBeat](https://howlongtobeat.com/) - A community-driven video game database for tracking completed games, managing backlogs, and recording playtime. Web · Free.
 
 ## Cross-Media Trackers
 
 - [Achriom](https://www.achriom.com/) - An all-in-one personal media library for books, movies, TV shows, anime, manga, music, podcasts, and games, with AI-powered collection insights. Web, iOS, Android · Freemium.
 - [Ryot](https://ryot.io/) - A tracker for books, movies, TV shows, anime, manga, music, podcasts, video games, and fitness activities. Web, PWA, Docker · **Self-hosted** · Freemium · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/IgnisDa/ryot)).
+- [Watcharr](https://watcharr.app/) - A self-hostable watched list for movies, TV shows, anime, and optionally video games, with ratings, status tracking, and user authentication. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/sbondCo/Watcharr)).
 - [Yamtrack](https://fuzzygrim.github.io/Yamtrack/) - A media tracker for movies, TV shows, anime, manga, video games, books, comics, and board games. Web, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/FuzzyGrim/Yamtrack)).
 
 ## Discontinued Services
