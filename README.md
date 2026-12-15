@@ -4,6 +4,8 @@ A curated list of apps, websites, and self-hosted tools for tracking what you re
 
 Discover services to track books, movies, TV shows, anime, manga, music, video games, and more.
 
+For food, drink, sports, outdoors, events and other real-life experiences, see also [awesome-life-trackers](https://github.com/creativedean/awesome-life-trackers).
+
 ## Contents
 
 - [Books & Reading](#books--reading)
