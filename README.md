@@ -98,6 +98,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 - [Apollon](https://github.com/gerejedetu/apollon-scrobbler) - A self-hosted, ListenBrainz-compatible music scrobbler for Cloudflare Workers with listening history, statistics, and a yearly Wrapped-style review. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/gerejedetu/apollon-scrobbler/blob/main/LICENSE)).
 - [Discogs](https://www.discogs.com/) - A music database and marketplace for cataloging physical collections, owned releases, and wantlists. Web, Android, iOS · Free.
+- [Grooves](https://joingrooves.app/) - Social album tracker for rating and reviewing albums, logging listening, building collections and following friends. Web, Android, iOS · Freemium.
 - [Koito](https://koito.io/) - A themeable, ListenBrainz-compatible scrobbler for tracking listening activity on your own server. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/gabehf/Koito)).
 - [Last.fm](https://www.last.fm/) - Track and discover music with listening history, statistics, charts, and recommendations. Web, Android, iOS · Freemium.
 - [Libre.fm](https://libre.fm/) - A free and open-source music scrobbling service for tracking listening history, statistics, and yearly recaps, as an alternative to Last.fm. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0-or-later](https://libre.fm/code/)).
@@ -112,6 +113,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Record Club](https://record.club/) - A social music network for tracking releases you are listening to, have listened to, or queued to hear, with ratings, reviews, lists, and following friends and artists. Web, Android, iOS · Freemium · No **Ads**.
 - [Web Scrobbler](https://webscrobbler.com/) - A browser extension for scrobbling music played in the browser to Last.fm, Libre.fm, and ListenBrainz, with now-playing notifications and a metadata filter. Web · Free · No **Ads** · **Open Source** ([MIT](https://github.com/web-scrobbler/web-scrobbler/blob/master/LICENSE.md)).
 - [Your Spotify](https://github.com/Yooooomi/your_spotify) - A self-hosted Spotify tracking dashboard for recording listening history and exploring personal listening statistics and charts. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/Yooooomi/your_spotify/blob/master/LICENSE)).
+
 
 ## Video Games
 
