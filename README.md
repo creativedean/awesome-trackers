@@ -44,6 +44,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 - [Bingers](https://bingers.app/) - A social TV show and movie tracker with a watchlist, episode tracking, ratings, community reactions, and TV Time history import. Web, Android, iOS · Freemium.
 - [Filmow](https://filmow.com/) - A Brazilian social movie and TV show tracker for maintaining a personal film library of watched, want-to-watch, and favorite titles, with ratings, comments, lists, and seasons and episodes tracking. Web, Android, iOS · Freemium.
+- [GoodWatch](https://goodwatch.app/) - A movie and TV show tracker for finding titles by mood and taste, comparing IMDb, Letterboxd, Rotten Tomatoes and Metacritic scores, and checking where they stream, with watch progress, wishlist, and ratings for signed-in members. Web · Free.
 - [IMDb](https://www.imdb.com/) - A movie and television database with watchlists, personal ratings, reviews, and recommendations. Web, Android, iOS · Free.
 - [JustWatch](https://www.justwatch.com/) - A streaming guide for finding movies and TV shows, with watchlists and streaming availability filters. Web, Android, iOS.
 - [Letterboxd](https://letterboxd.com/) - A social film diary for logging movies, writing reviews, rating films, creating lists, and discovering cinema. Web, Android, iOS · Freemium.
