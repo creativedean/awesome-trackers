@@ -30,6 +30,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 ## Books & Reading
 
+- [BookMeter](https://bookmeter.com/) - Japanese book tracker for logging reading progress, visualizing page counts and stats, writing short reviews, and discovering books through community shelves. Web, Android, iOS · Free.
 - [BookWyrm](https://joinbookwyrm.com/) - A federated social network for tracking reading status, writing reviews, and discovering books through ActivityPub communities. Web, Docker · **Self-hosted** · Free · **Open Source** ([Anti-Capitalist Software License v1.4](https://codeberg.org/bookwyrm-social/bookwyrm/src/branch/main/LICENSE.md)).
 - [Fable](https://fable.co/) - A social book tracker for organizing reading lists, setting goals and streaks, rating and reviewing books, and joining book clubs, with TV show tracking and Goodreads import. Android, iOS · Freemium.
 - [Goodreads](https://www.goodreads.com/) - A social book-tracking platform for organizing reading lists, tracking progress, rating books, and sharing reviews. Web, Android, iOS · Free.
@@ -39,6 +40,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Openreads](https://github.com/mateusz-bak/openreads) - A privacy-oriented open-source book tracker for keeping lists of finished, currently reading, want-to-read, and unfinished books, with statistics and Open Library search. Android, iOS, Linux · Free · **Open Source** ([GPL-2.0](https://github.com/mateusz-bak/openreads/blob/master/LICENSE)).
 - [Skoob](https://www.skoob.com.br/) - A Brazilian social network for organizing books, tracking reading progress, creating lists, and sharing reviews. Web, Android, iOS · Free.
 - [The StoryGraph](https://thestorygraph.com/) - A book tracker for reading statistics, personalized recommendations, reading challenges, and mood-based discovery. Web, Android, iOS · Freemium.
+
 
 ## Movies & TV Shows
 
