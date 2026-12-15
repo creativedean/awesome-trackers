@@ -38,6 +38,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Jelu](https://github.com/bayang/jelu) - A self-hosted book tracker for read, currently reading, and want-to-read lists, with reading history and statistics, reviews, tags, and Goodreads import. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/bayang/jelu/blob/main/LICENSE)).
 - [Libby](https://libbyapp.com/) - Borrow and read ebooks, audiobooks, and magazines from participating public libraries. Web, Android, iOS · Free (library card required).
 - [Openreads](https://github.com/mateusz-bak/openreads) - A privacy-oriented open-source book tracker for keeping lists of finished, currently reading, want-to-read, and unfinished books, with statistics and Open Library search. Android, iOS, Linux · Free · **Open Source** ([GPL-2.0](https://github.com/mateusz-bak/openreads/blob/master/LICENSE)).
+- [Pagebound](https://pagebound.co/) - Social book tracker for organizing libraries, tracking progress and goals, and discussing each title in spoiler-safe forums with quests and badges. Web, Android, iOS · Freemium.
 - [Skoob](https://www.skoob.com.br/) - A Brazilian social network for organizing books, tracking reading progress, creating lists, and sharing reviews. Web, Android, iOS · Free.
 - [The StoryGraph](https://thestorygraph.com/) - A book tracker for reading statistics, personalized recommendations, reading challenges, and mood-based discovery. Web, Android, iOS · Freemium.
 
