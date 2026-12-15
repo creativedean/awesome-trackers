@@ -47,6 +47,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [IMDb](https://www.imdb.com/) - A movie and television database with watchlists, personal ratings, reviews, and recommendations. Web, Android, iOS · Free.
 - [JustWatch](https://www.justwatch.com/) - A streaming guide for finding movies and TV shows, with watchlists and streaming availability filters. Web, Android, iOS.
 - [Letterboxd](https://letterboxd.com/) - A social film diary for logging movies, writing reviews, rating films, creating lists, and discovering cinema. Web, Android, iOS · Freemium.
+- [Lumigo](https://lumigo.tv/en-US) - A movie and TV show tracker for tracking watched, watching, and planned titles, with ratings, reviews, lists, and mood-based AI search. Web · Freemium.
 - [Movary](https://movary.org/) - A self-hosted movie tracker for watch history, ratings, statistics, and imports from Trakt, Letterboxd, and Netflix. Web, PWA, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([MIT](https://github.com/leepeuker/movary)).
 - [Movie Paradise](https://movieparadise.app/) - A movie and TV show tracker and diary for episode tracking, ratings, lists, calendars, statistics, and imports from TV Time, Trakt, and Letterboxd. Web, Android, iOS · Freemium.
 - [MovieLens](https://movielens.org/) - A non-commercial movie recommendation platform that uses personal ratings and viewing preferences. Web · Free · No **Ads**.
