@@ -47,6 +47,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 - [BetaSeries](https://www.betaseries.com) - Track TV shows and movies with episode calendar, progress, streaming availability and recommendations. Web, Android, iOS · Freemium.
 - [Binge](https://binge.movie/) - Track movies and shows with watchlist, episode progress, ratings, where-to-watch, and Trakt imports across Apple devices. iOS, iPadOS, macOS, Apple TV, Apple Watch, visionOS · Freemium.
+- [Bingeable](https://bingeable.app) - Social tracker for films and shows to log, rate, exchange recommendations, and discuss with friends and film lovers. iOS · Free.
 - [Bingers](https://bingers.app/) - A social TV show and movie tracker with a watchlist, episode tracking, ratings, community reactions, and TV Time history import. Web, Android, iOS · Freemium.
 - [Filmow](https://filmow.com/) - A Brazilian social movie and TV show tracker for maintaining a personal film library of watched, want-to-watch, and favorite titles, with ratings, comments, lists, and seasons and episodes tracking. Web, Android, iOS · Freemium.
 - [GoodWatch](https://goodwatch.app/) - A movie and TV show tracker for finding titles by mood and taste, comparing IMDb, Letterboxd, Rotten Tomatoes and Metacritic scores, and checking where they stream, with watch progress, wishlist, and ratings for signed-in members. Web · Free.
