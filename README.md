@@ -78,6 +78,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Sofa Time](https://sofatime.app/) - A TV show and movie tracker for discovering titles across streaming services, tracking episodes, organizing lists, ratings, calendars, statistics, and syncing with Trakt and Simkl. Android, iOS · Freemium.
 - [Suite TV](https://www.suitetv.app/en) - A TV show and movie tracker for checking off episodes, ratings and reactions, comments, friends, shared lists, statistics, and importing TV Time history. Web, Android, iOS · Freemium.
 - [surf](https://watch.surf) - Track streaming subscriptions and household viewing to flag unused services for pausing, with recommendations. iOS · Free · No **Ads**.
+- [Telli](https://watchtelli.com/) - Rank movies and shows through head-to-head battles into personal ordered lists, with watchlist, episode tracking and alerts. Web, iOS · Free.
 - [TMDB](https://www.themoviedb.org/) - A community-driven movie and TV database with personal watchlists, custom lists, ratings, and detailed media information. Web, Android, iOS · Free.
 - [Tracky](https://github.com/Programie/Tracky) - A self-hosted movie and TV show tracker for watched history and episode tracking, with optional scrobbling from Kodi. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/Programie/Tracky/blob/main/LICENSE)).
 - [Trakt](https://trakt.tv/) - Track movies and TV shows, manage watch history, discover recommendations, and synchronize viewing activity across supported applications. Web, Android, iOS · Freemium.
