@@ -45,6 +45,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 
 ## Movies & TV Shows
 
+- [BetaSeries](https://www.betaseries.com) - Track TV shows and movies with episode calendar, progress, streaming availability and recommendations. Web, Android, iOS · Freemium.
 - [Bingers](https://bingers.app/) - A social TV show and movie tracker with a watchlist, episode tracking, ratings, community reactions, and TV Time history import. Web, Android, iOS · Freemium.
 - [Filmow](https://filmow.com/) - A Brazilian social movie and TV show tracker for maintaining a personal film library of watched, want-to-watch, and favorite titles, with ratings, comments, lists, and seasons and episodes tracking. Web, Android, iOS · Freemium.
 - [GoodWatch](https://goodwatch.app/) - A movie and TV show tracker for finding titles by mood and taste, comparing IMDb, Letterboxd, Rotten Tomatoes and Metacritic scores, and checking where they stream, with watch progress, wishlist, and ratings for signed-in members. Web · Free.
@@ -71,6 +72,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Tracky](https://github.com/Programie/Tracky) - A self-hosted movie and TV show tracker for watched history and episode tracking, with optional scrobbling from Kodi. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/Programie/Tracky/blob/main/LICENSE)).
 - [Trakt](https://trakt.tv/) - Track movies and TV shows, manage watch history, discover recommendations, and synchronize viewing activity across supported applications. Web, Android, iOS · Freemium.
 - [WeTrakr](https://wetrakr.com/) - A movie and TV tracker with automatic viewing tracking, streaming integrations, watchlists, ratings, and history imports. Web · Freemium · No **Ads**.
+
 
 ## Anime & Manga
 
