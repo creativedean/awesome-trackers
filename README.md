@@ -42,7 +42,6 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Skoob](https://www.skoob.com.br/) - A Brazilian social network for organizing books, tracking reading progress, creating lists, and sharing reviews. Web, Android, iOS · Free.
 - [The StoryGraph](https://thestorygraph.com/) - A book tracker for reading statistics, personalized recommendations, reading challenges, and mood-based discovery. Web, Android, iOS · Freemium.
 
-
 ## Movies & TV Shows
 
 - [BetaSeries](https://www.betaseries.com) - Track TV shows and movies with episode calendar, progress, streaming availability and recommendations. Web, Android, iOS · Freemium.
@@ -84,7 +83,6 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Trakt](https://trakt.tv/) - Track movies and TV shows, manage watch history, discover recommendations, and synchronize viewing activity across supported applications. Web, Android, iOS · Freemium.
 - [WeTrakr](https://wetrakr.com/) - A movie and TV tracker with automatic viewing tracking, streaming integrations, watchlists, ratings, and history imports. Web · Freemium · No **Ads**.
 
-
 ## Anime & Manga
 
 - [AniList](https://anilist.co/) - Track anime and manga with detailed statistics, personalized lists, ratings, recommendations, and a public API. Web · Free.
@@ -115,7 +113,6 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [Web Scrobbler](https://webscrobbler.com/) - A browser extension for scrobbling music played in the browser to Last.fm, Libre.fm, and ListenBrainz, with now-playing notifications and a metadata filter. Web · Free · No **Ads** · **Open Source** ([MIT](https://github.com/web-scrobbler/web-scrobbler/blob/master/LICENSE.md)).
 - [Your Spotify](https://github.com/Yooooomi/your_spotify) - A self-hosted Spotify tracking dashboard for recording listening history and exploring personal listening statistics and charts. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/Yooooomi/your_spotify/blob/master/LICENSE)).
 
-
 ## Video Games
 
 - [Backloggd](https://backloggd.com/) - A video game collection tracker for logging played, playing, backlog, and wishlist games with ratings, reviews, lists, and play journals. Web · Free.
@@ -134,7 +131,6 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [VideoGameTrackarr](https://github.com/wwwescape/VideoGameTrackarr) - A self-hosted web app for tracking your video game collection: what you own, what you want, and what you're playing, with an IGDB catalog, Steam sync, and wishlist sale alerts. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/wwwescape/VideoGameTrackarr)).
 - [VNDB](https://vndb.org/) - Community wiki database for visual novels with releases, staff and tags, plus personal lists, wishlists and ratings. Web · Free · **Open Source** ([AGPL-3.0-only](https://g.blicky.net/vndb.git/)).
 - [WELEB](https://weleb.gg/) - A video game tracker and discovery search engine for organizing your library, logging play sessions, and finding games by advanced criteria, alone or cross-referenced with friends' libraries. Web · Free · No **Ads**.
-
 
 ## Board Games
 
@@ -164,7 +160,6 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [UpNext Brief](https://upnextbrief.com/) - A cross-media release tracker for books, TV shows, movies, music, games, and live events, with release-day email alerts and imports from Trakt, Simkl, Serializd, and TV Time exports. Web, Android, iOS · Freemium.
 - [Watcharr](https://watcharr.app/) - A self-hostable watched list for movies, TV shows, anime, and optionally video games, with ratings, status tracking, and user authentication. Web, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/sbondCo/Watcharr)).
 - [Yamtrack](https://fuzzygrim.github.io/Yamtrack/) - A media tracker for movies, TV shows, anime, manga, video games, books, comics, and board games. Web, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/FuzzyGrim/Yamtrack)).
-
 
 ## Scrobbling & Sync Tools
 
