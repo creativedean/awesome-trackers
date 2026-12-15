@@ -73,6 +73,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [AniList](https://anilist.co/) - Track anime and manga with detailed statistics, personalized lists, ratings, recommendations, and a public API. Web · Free.
 - [Anime-Planet](https://www.anime-planet.com/) - An anime and manga database with personal tracking lists, recommendations, reviews, and community-curated content. Web · Free.
 - [Kitsu](https://kitsu.app/) - Discover and track anime and manga with personalized lists, ratings, reviews, and community features. Web, Android, iOS · Free.
+- [League of Comic Geeks](https://leagueofcomicgeeks.com/) - A comic book database and collection tracker for cataloguing owned, read and wanted issues, managing pull lists and subscriptions, tracking reading progress, and following upcoming releases. Web, Android, iOS · Freemium.
 - [MyAnimeList](https://myanimelist.net/) - Track anime episodes and manga reading progress, with ratings, reviews, and personalized lists. Web, Android, iOS · Freemium.
 - [Shikimori](https://shikimori.io/) - A Russian-language anime and manga encyclopedia and community for tracking watching and reading progress, with ratings, reviews, collections, and recommendations. Web · Free.
 
