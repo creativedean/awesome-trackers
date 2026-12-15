@@ -55,6 +55,7 @@ Discover services to track books, movies, TV shows, anime, manga, music, video g
 - [iCheckMovies](https://icheckmovies.com/) - A movie and TV show checklist tracker for marking movies as seen, liked or favourited, tracking progress and awards on official lists, personal recommendations, and creating your own lists. Web · Freemium.
 - [IMDb](https://www.imdb.com/) - A movie and television database with watchlists, personal ratings, reviews, and recommendations. Web, Android, iOS · Free.
 - [JustWatch](https://www.justwatch.com/) - A streaming guide for finding movies and TV shows, with watchlists and streaming availability filters. Web, Android, iOS.
+- [Kinopoisk](https://www.kinopoisk.ru) - Russian movie and TV database with ratings, reviews and watch history, plus streaming and cinema tickets. Web, Android, iOS · Freemium.
 - [Letterboxd](https://letterboxd.com/) - A social film diary for logging movies, writing reviews, rating films, creating lists, and discovering cinema. Web, Android, iOS · Freemium.
 - [Lumigo](https://lumigo.tv/en-US) - A movie and TV show tracker for tracking watched, watching, and planned titles, with ratings, reviews, lists, and mood-based AI search. Web · Freemium.
 - [Millimetre](https://millimetre.app/) - A social film diary for logging watched films with ratings, diary entries and reviews, watchlists, and collaborative collections with friends, with Letterboxd import. Web, iOS · Freemium.
