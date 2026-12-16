@@ -1,0 +1,13 @@
+{
+  "name": "awesome-trackers-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static catalog for Awesome Trackers, fed directly by README.md.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
