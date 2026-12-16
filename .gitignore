@@ -1,1 +1,24 @@
+# OS and file manager
 .DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Dependencies and logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Build, deployment and test output
+_site/
+dist/
+coverage/
+test-results/
