@@ -32,6 +32,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 
 ## Books & Reading
 
+- [BookLogr](https://booklogr.app/) - A self-hosted reading tracker for managing a personal library with reading lists, progress, ratings, notes, quotes, and Open Library search. Web, Docker · **Self-hosted** · Free · **Open Source** ([Apache-2.0](https://github.com/Mozzo1000/booklogr)).
 - [BookMeter](https://bookmeter.com/) - Japanese book tracker for logging reading progress, visualizing page counts and stats, writing short reviews, and discovering books through community shelves. Web, Android, iOS · Free.
 - [BookWyrm](https://joinbookwyrm.com/) - A federated social network for tracking reading status, writing reviews, and discovering books through ActivityPub communities. Web, Docker · **Self-hosted** · Free · **Open Source** ([Anti-Capitalist Software License v1.4](https://codeberg.org/bookwyrm-social/bookwyrm/src/branch/main/LICENSE.md)).
 - [Fable](https://fable.co/) - A social book tracker for organizing reading lists, setting goals and streaks, rating and reviewing books, and joining book clubs, with TV show tracking and Goodreads import. Android, iOS · Freemium.
@@ -77,6 +78,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 - [SeriesGuide](https://www.seriesgui.de/) - An Android TV show and movie tracker for tracking episodes and movies, watch history, lists, and statistics, with optional Trakt sync and cloud backup. Android · Freemium · **Open Source** ([GPL-3.0-or-later](https://github.com/UweTrottmann/SeriesGuide/blob/main/LICENSES/GPL-3.0-or-later.txt)).
 - [Showly](https://www.showlyapp.com/) - A TV show and movie tracker fully integrated with Trakt.tv for tracking progress, watchlists, collections, lists, statistics, and notifications. Android, iOS · Freemium.
 - [Simkl](https://simkl.com/) - Track movies, TV shows, and anime with watch history, automatic tracking integrations, statistics, and personalized recommendations. Web, Android, iOS · Freemium.
+- [Sofa](https://sofa.watch/) - A self-hosted movie and TV tracker for episode progress, watch history, recommendations, and automatic logging from Plex, Jellyfin, and Emby with Trakt, Simkl, and Letterboxd import. Web, Android, iOS, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/jakejarvis/sofa)).
 - [Sofa Time](https://sofatime.app/) - A TV show and movie tracker for discovering titles across streaming services, tracking episodes, organizing lists, ratings, calendars, statistics, and syncing with Trakt and Simkl. Android, iOS · Freemium.
 - [Suite TV](https://www.suitetv.app/en) - A TV show and movie tracker for checking off episodes, ratings and reactions, comments, friends, shared lists, statistics, and importing TV Time history. Web, Android, iOS · Freemium.
 - [surf](https://watch.surf) - Track streaming subscriptions and household viewing to flag unused services for pausing, with recommendations. iOS · Free · No **Ads**.
