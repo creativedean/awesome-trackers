@@ -149,6 +149,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 ## Cross-Media Trackers
 
 - [Achriom](https://www.achriom.com/) - An all-in-one personal media library for books, movies, TV shows, anime, manga, music, podcasts, and games, with AI-powered collection insights. Web, iOS, Android · Freemium.
+- [Floppy](https://github.com/dannyvfilms/Floppy) - A self-hosted all-in-one media tracker for movies, TV, anime, books, comics, manga, games, board games, music, and podcasts. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([AGPL-3.0](https://github.com/dannyvfilms/Floppy/blob/latest/LICENSE)).
 - [Kezai](https://www.kezai.app/en) - A cross-media cultural journal for books, films, series, manga, anime, and games, with progress tracking, notes, lists, a shared couple mode, browser-extension auto-tracking, and imports from Letterboxd, Goodreads, Trakt, and MyAnimeList. Web · Freemium · No **Ads**.
 - [Logfolio](https://logfolio.co/) - A cross-media tracker for books, manga, films, TV, anime, games, albums, songs, and podcasts on one shareable page, with ratings, reviews, lists, and imports from Goodreads, Letterboxd, StoryGraph, IMDb, Trakt, Steam, and Spotify. Web · Freemium.
 - [NeoDB](https://neodb.net/) - Federated community platform for tracking books, movies, TV shows, music, games, podcasts and performances with collections, ratings and reviews. Web, Docker · **Self-hosted** · Free · **Open Source** ([AGPL-3.0](https://github.com/neodb-social/neodb/blob/main/LICENSE)).
