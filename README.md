@@ -32,6 +32,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 
 ## Books & Reading
 
+- [BookLogr](https://booklogr.app/) - A self-hosted reading tracker for managing a personal library with reading lists, progress, ratings, notes, quotes, and Open Library search. Web, Docker · **Self-hosted** · Free · **Open Source** ([Apache-2.0](https://github.com/Mozzo1000/booklogr)).
 - [BookMeter](https://bookmeter.com/) - Japanese book tracker for logging reading progress, visualizing page counts and stats, writing short reviews, and discovering books through community shelves. Web, Android, iOS · Free.
 - [BookWyrm](https://joinbookwyrm.com/) - A federated social network for tracking reading status, writing reviews, and discovering books through ActivityPub communities. Web, Docker · **Self-hosted** · Free · **Open Source** ([Anti-Capitalist Software License v1.4](https://codeberg.org/bookwyrm-social/bookwyrm/src/branch/main/LICENSE.md)).
 - [Fable](https://fable.co/) - A social book tracker for organizing reading lists, setting goals and streaks, rating and reviewing books, and joining book clubs, with TV show tracking and Goodreads import. Android, iOS · Freemium.
