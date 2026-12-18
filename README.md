@@ -95,6 +95,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 - [AniList](https://anilist.co/) - Track anime and manga with detailed statistics, personalized lists, ratings, recommendations, and a public API. Web · Free.
 - [Anime-Planet](https://www.anime-planet.com/) - An anime and manga database with personal tracking lists, recommendations, reviews, and community-curated content. Web · Free.
 - [Kitsu](https://kitsu.app/) - Discover and track anime and manga with personalized lists, ratings, reviews, and community features. Web, Android, iOS · Free.
+- [Kurozora](https://kurozora.app/) - An anime, manga, and game database and community for discovering titles and keeping a personal library. Web, Android, iOS, macOS, Linux · Free · **Open Source** ([GPL-3.0](https://github.com/Kurozora/kurozora-web/blob/master/LICENSE)).
 - [League of Comic Geeks](https://leagueofcomicgeeks.com/) - A comic book database and collection tracker for cataloguing owned, read and wanted issues, managing pull lists and subscriptions, tracking reading progress, and following upcoming releases. Web, Android, iOS · Freemium.
 - [MyAnimeList](https://myanimelist.net/) - Track anime episodes and manga reading progress, with ratings, reviews, and personalized lists. Web, Android, iOS · Freemium.
 - [Shikimori](https://shikimori.io/) - A Russian-language anime and manga encyclopedia and community for tracking watching and reading progress, with ratings, reviews, collections, and recommendations. Web · Free.
