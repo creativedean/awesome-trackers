@@ -45,7 +45,7 @@ npm test
 
 There are no dependencies to install. The smoke test requires Node.js 22+ and Google Chrome or Chromium. Set `CHROME_PATH` to use a specific browser binary, or `CHROME_NO_SANDBOX=1` in containers and CI environments.
 
-The test starts the preview server on an ephemeral port, drives the page in headless Chrome and checks the catalog, search, filters, shareable URL state, sorting, pagination, theme persistence, mobile layout (390 px and 320 px), and the README error/retry flow.
+The test starts the preview server on an ephemeral port, drives the page in headless Chrome and checks the catalog, search, filters, shareable URL state, sorting, pagination, theme persistence, mobile layout (390 px and 320 px), and the README error/retry flow. Its expectations are derived from the catalog rendered from the current `README.md`, so adding or removing trackers does not require editing the test.
 
 CI runs the same test on every pull request and push. Pull requests only run the test job; deployment is limited to `main` and manual `workflow_dispatch` runs.
 
