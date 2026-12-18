@@ -45,6 +45,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 - [Pagebound](https://pagebound.co/) - Social book tracker for organizing libraries, tracking progress and goals, and discussing each title in spoiler-safe forums with quests and badges. Web, Android, iOS · Freemium.
 - [Skoob](https://www.skoob.com.br/) - A Brazilian social network for organizing books, tracking reading progress, creating lists, and sharing reviews. Web, Android, iOS · Free.
 - [The StoryGraph](https://thestorygraph.com/) - A book tracker for reading statistics, personalized recommendations, reading challenges, and mood-based discovery. Web, Android, iOS · Freemium.
+- [Tome](https://github.com/masonfox/tome) - A self-hosted book tracker that reads your Calibre library, with reading status and progress, streaks, goals, shelves, series, a journal, and tag management. Web, Docker · **Self-hosted** · Free · **Open Source** ([MIT](https://github.com/masonfox/tome/blob/develop/LICENSE)).
 
 ## Movies & TV Shows
 
