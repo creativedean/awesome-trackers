@@ -103,6 +103,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 
 ## Music & Scrobbling
 
+- [Album of the Year](https://www.albumoftheyear.org/) - A music database and community for rating and reviewing albums, building lists, and exploring critic and user aggregate scores and year-end charts. Web · Freemium.
 - [Apollon](https://github.com/gerejedetu/apollon-scrobbler) - A self-hosted, ListenBrainz-compatible music scrobbler for Cloudflare Workers with listening history, statistics, and a yearly Wrapped-style review. Web · **Self-hosted** · Free · No **Ads** · **Open Source** ([AGPL-3.0](https://github.com/gerejedetu/apollon-scrobbler/blob/main/LICENSE)).
 - [Discogs](https://www.discogs.com/) - A music database and marketplace for cataloging physical collections, owned releases, and wantlists. Web, Android, iOS · Free.
 - [Grooves](https://joingrooves.app/) - Social album tracker for rating and reviewing albums, logging listening, building collections and following friends. Web, Android, iOS · Freemium.
