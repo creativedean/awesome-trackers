@@ -140,6 +140,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 - [Tracker.gg](https://tracker.gg/) - A player statistics tracker for competitive games, with profiles, match history, and performance insights across titles like Valorant, Fortnite, Apex Legends, and Counter-Strike 2. Web, Android, iOS · Freemium.
 - [VideoGameTrackarr](https://github.com/wwwescape/VideoGameTrackarr) - A self-hosted web app for tracking your video game collection: what you own, what you want, and what you're playing, with an IGDB catalog, Steam sync, and wishlist sale alerts. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([GPL-3.0](https://github.com/wwwescape/VideoGameTrackarr)).
 - [VNDB](https://vndb.org/) - Community wiki database for visual novels with releases, staff and tags, plus personal lists, wishlists and ratings. Web · Free · **Open Source** ([AGPL-3.0-only](https://g.blicky.net/vndb.git/)).
+- [Watchflank for PC](https://watchflank.com/pc) - A VALORANT match tracker for following rank changes and filtering past matches by map, agent, or result. Windows · Free · No **Ads**.
 - [WELEB](https://weleb.gg/) - A video game tracker and discovery search engine for organizing your library, logging play sessions, and finding games by advanced criteria, alone or cross-referenced with friends' libraries. Web · Free · No **Ads**.
 
 ## Board Games
