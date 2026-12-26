@@ -156,6 +156,7 @@ For food, drink, sports, outdoors, events and other real-life experiences, see a
 ## Cross-Media Trackers
 
 - [Achriom](https://www.achriom.com/) - An all-in-one personal media library for books, movies, TV shows, anime, manga, music, podcasts, and games, with AI-powered collection insights. Web, iOS, Android · Freemium.
+- [AllCheck](https://allcheck.app/) - A cross-media tracker for movies, TV shows, video games, and books in one library, with season and episode tracking, ratings, personal lists, a journal, official film lists with watched progress, JSON export, and imports from Letterboxd, IMDb, Goodreads, and TV Time. Web · Free.
 - [Floppy](https://github.com/dannyvfilms/Floppy) - A self-hosted all-in-one media tracker for movies, TV, anime, books, comics, manga, games, board games, music, and podcasts. Web, PWA, Docker · **Self-hosted** · Free · **Open Source** ([AGPL-3.0](https://github.com/dannyvfilms/Floppy/blob/latest/LICENSE)).
 - [Kezai](https://www.kezai.app/en) - A cross-media cultural journal for books, films, series, manga, anime, and games, with progress tracking, notes, lists, a shared couple mode, browser-extension auto-tracking, and imports from Letterboxd, Goodreads, Trakt, and MyAnimeList. Web · Freemium · No **Ads**.
 - [Logfolio](https://logfolio.co/) - A cross-media tracker for books, manga, films, TV, anime, games, albums, songs, and podcasts on one shareable page, with ratings, reviews, lists, and imports from Goodreads, Letterboxd, StoryGraph, IMDb, Trakt, Steam, and Spotify. Web · Freemium.
